@@ -26,9 +26,9 @@ function handleFormSubmit(event) {
   event.preventDefault();
   const status = document.getElementById("form-status");
   if (status) {
-    status.textContent = "Thank you! We will contact you soon.";
+    status.textContent = "Demo only: this form does not send messages. Please use the listed contact details.";
   }
-  event.target.reset();
+  // Keep entered details because no message was sent.
 }
 
 // Footer year
